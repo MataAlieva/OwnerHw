@@ -18,6 +18,7 @@ public class TestBase {
 
         if (config.isRemote()) {
             Configuration.remote = config.remoteUrl();
+            Configuration.browserVersion = config.browserVersion();
 
             DesiredCapabilities capabilities = new DesiredCapabilities();
             capabilities.setCapability("selenoid:options", Map.of(
@@ -25,6 +26,8 @@ public class TestBase {
                     "enableVideo", true
             ));
             Configuration.browserCapabilities = capabilities;
+        } else {
+            Configuration.browser = "chrome";
         }
     }
 }

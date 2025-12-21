@@ -12,10 +12,10 @@ public interface WebConfig extends Config {
     String browser();
 
     @Key("browserVersion")
-    @DefaultValue("128.0")
     String browserVersion();
 
     @Key("isRemote")
+    @DefaultValue("false")
     boolean isRemote();
 
     @Key("remoteUrl")
