@@ -6,7 +6,7 @@ import static com.codeborne.selenide.Selenide.open;
 
 public class SimpleTest extends TestBase {
     @Test
-    void successfulTest () {
+    void successfulTest() {
         open("https://www.google.com/");
     }
 }
